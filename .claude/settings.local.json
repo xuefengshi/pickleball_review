@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "*",
+      "Bash(rm src/input_videos:*)",
+      "Bash(rm src/output_videos:*)",
+      "Bash(rm src/reports:*)",
+      "Bash(rm src/tracker_stubs:*)",
+      "Bash(rm -rf src/input_videos:*)",
+      "Bash(rm -rf src/output_videos:*)",
+      "Bash(rm -rf src/reports:*)",
+      "Bash(rm -rf src/tracker_stubs:*)",
+      "Bash(rmdir src/input_videos:*)",
+      "Bash(rmdir src/output_videos:*)",
+      "Bash(rmdir src/reports:*)",
+      "Bash(rmdir src/tracker_stubs:*)",
+      "Bash(del src/input_videos:*)",
+      "Bash(del src/output_videos:*)",
+      "Bash(del src/reports:*)",
+      "Bash(del src/tracker_stubs:*)",
+      "Bash(tree:*)"
+    ],
+    "deny": [
+      "Bash(rm :*)",
+      "Bash(del :*)",
+      "Bash(rmdir :*)",
+      "Bash(Remove-Item :*)"
+    ],
+    "ask": []
+  },
+  "outputStyle": "default"
+}
